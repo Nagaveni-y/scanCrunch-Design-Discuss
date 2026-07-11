@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScanCrunch | Smart QR Food Ordering Platform</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;
+        }
+
+        body{
+            background:#f5f7fa;
+            color:#333;
+            line-height:1.6;
+        }
+
+        header{
+            background:linear-gradient(135deg,#ff6b35,#ff9800);
+            color:white;
+            padding:80px 20px;
+            text-align:center;
+        }
+
+        header h1{
+            font-size:55px;
+            margin-bottom:15px;
+        }
+
+        header p{
+            font-size:22px;
+            opacity:.95;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:30px;
+            padding:15px 35px;
+            background:white;
+            color:#ff6b35;
+            text-decoration:none;
+            border-radius:30px;
+            font-weight:bold;
+            transition:.3s;
+        }
+
+        .btn:hover{
+            background:#333;
+            color:white;
+        }
+
+        section{
+            max-width:1200px;
+            margin:auto;
+            padding:70px 20px;
+        }
+
+        h2{
+            text-align:center;
+            color:#ff6b35;
+            margin-bottom:40px;
+            font-size:38px;
+        }
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:25px;
+        }
+
+        .card{
+            background:white;
+            border-radius:15px;
+            padding:25px;
+            box-shadow:0 10px 25px rgba(0,0,0,.08);
+            transition:.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-8px);
+        }
+
+        .card h3{
+            margin-bottom:15px;
+            color:#ff6b35;
+        }
+
+        ul{
+            padding-left:20px;
+        }
+
+        li{
+            margin:8px 0;
+        }
+
+        .steps{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+            gap:20px;
+        }
+
+        .step{
+            background:white;
+            border-left:5px solid #ff6b35;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 8px 20px rgba(0,0,0,.08);
+        }
+
+        .tech{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:15px;
+        }
+
+        .badge{
+            background:#ff6b35;
+            color:white;
+            padding:12px 22px;
+            border-radius:30px;
+            font-weight:bold;
+        }
+
+        footer{
+            background:#222;
+            color:white;
+            text-align:center;
+            padding:35px;
+            margin-top:50px;
+        }
+
+        @media(max-width:768px){
+            header h1{
+                font-size:38px;
+            }
+
+            header p{
+                font-size:18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+
+<h1>🍽️ ScanCrunch</h1>
+
+<p>Scan • Browse • Order • Enjoy</p>
+
+<p>
+A Smart QR-Based Food Ordering Platform that transforms the dining experience by allowing customers to scan a QR code, browse the restaurant menu, place orders, and track them in real time.
+</p>
+
+<a href="https://github.com/" class="btn">View on GitHub</a>
+
+</header>
+
+<section>
+
+<h2>📌 About ScanCrunch</h2>
+
+<p style="text-align:center;font-size:18px;max-width:900px;margin:auto;">
+ScanCrunch is a modern digital restaurant ordering solution designed for restaurants,
+cafés, hotels, food courts, and cloud kitchens.
+Customers simply scan a QR code to access the restaurant's digital menu, customize their food,
+place orders, make payments, and receive live updates—all without waiting for a waiter.
+</p>
+
+</section>
+
+<section>
+
+<h2>✨ Customer Features</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>📱 QR Ordering</h3>
+<ul>
+<li>Scan QR Code</li>
+<li>Instant Menu Access</li>
+<li>Table-Based Ordering</li>
+<li>Contactless Experience</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🍔 Smart Menu</h3>
+<ul>
+<li>Browse Categories</li>
+<li>Food Images</li>
+<li>Descriptions</li>
+<li>Ingredients</li>
+<li>Ratings & Reviews</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🛒 Shopping</h3>
+<ul>
+<li>Add to Cart</li>
+<li>Customize Orders</li>
+<li>Coupons</li>
+<li>Favorites</li>
+<li>Order History</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>💳 Payments</h3>
+<ul>
+<li>Online Payment</li>
+<li>Cash Payment</li>
+<li>Live Order Tracking</li>
+<li>Notifications</li>
+<li>Digital Receipt</li>
+</ul>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>🏨 Restaurant Features</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Restaurant Dashboard</h3>
+
+<ul>
+<li>Menu Management</li>
+<li>Category Management</li>
+<li>QR Code Generator</li>
+<li>Restaurant Profile</li>
+</ul>
+
+</div>
+
+<div class="card">
+<h3>Order Management</h3>
+
+<ul>
+<li>Receive Orders</li>
+<li>Kitchen Display</li>
+<li>Track Orders</li>
+<li>Manage Status</li>
+</ul>
+
+</div>
+
+<div class="card">
+<h3>Business Management</h3>
+
+<ul>
+<li>Analytics</li>
+<li>Reports</li>
+<li>Offers</li>
+<li>Inventory</li>
+</ul>
+
+</div>
+
+<div class="card">
+<h3>Administration</h3>
+
+<ul>
+<li>Staff Management</li>
+<li>Customer Reviews</li>
+<li>Notifications</li>
+<li>Role Permissions</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>🚀 How It Works</h2>
+
+<div class="steps">
+
+<div class="step">
+<h3>1️⃣ Scan QR</h3>
+<p>Customer scans the QR code available at the restaurant.</p>
+</div>
+
+<div class="step">
+<h3>2️⃣ Browse Menu</h3>
+<p>View categories, dishes, prices, images, and descriptions.</p>
+</div>
+
+<div class="step">
+<h3>3️⃣ Place Order</h3>
+<p>Add food to the cart, customize items, and confirm the order.</p>
+</div>
+
+<div class="step">
+<h3>4️⃣ Kitchen Receives Order</h3>
+<p>The restaurant instantly receives the order for preparation.</p>
+</div>
+
+<div class="step">
+<h3>5️⃣ Track Status</h3>
+<p>Customer receives real-time updates until the food is served.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>🛠 Technology Stack</h2>
+
+<div class="tech">
+
+<div class="badge">React</div>
+<div class="badge">Next.js</div>
+<div class="badge">Flutter</div>
+<div class="badge">Node.js</div>
+<div class="badge">Express.js</div>
+<div class="badge">MongoDB</div>
+<div class="badge">PostgreSQL</div>
+<div class="badge">JWT</div>
+<div class="badge">Docker</div>
+<div class="badge">AWS</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>🎯 Vision</h2>
+
+<p style="text-align:center;font-size:20px;max-width:900px;margin:auto;">
+Our mission is to modernize restaurants with a fast, secure, and contactless food ordering platform that improves customer satisfaction while simplifying restaurant operations.
+</p>
+
+</section>
+
+<footer>
+
+<h2 style="color:white;">🍽️ ScanCrunch</h2>
+
+<p>Scan • Browse • Order • Enjoy</p>
+
+<p style="margin-top:15px;">
+© 2026 ScanCrunch. All Rights Reserved.
+</p>
+
+</footer>
+
+</body>
+</html>
