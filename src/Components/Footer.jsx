@@ -1,7 +1,9 @@
 function Footer() {
   return (
-    <footer>
+    <footer className="footer">
       <p>© 2026 ScanCrunch. All Rights Reserved.</p>
+
+      <p>Email: support@scancrunch.com</p>
     </footer>
   );
 }
